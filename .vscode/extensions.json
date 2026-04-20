@@ -4,7 +4,7 @@
     "warmthsea.vscode-custom-code-color",
     "vscode-icons-team.vscode-icons",
     "davidanson.vscode-markdownlint",
-    "ms-azuretools.vscode-docker",
+    // "ms-azuretools.vscode-docker",
     "stylelint.vscode-stylelint",
     "bradlc.vscode-tailwindcss",
     "dbaeumer.vscode-eslint",
@@ -13,7 +13,7 @@
     "redhat.vscode-yaml",
     "csstools.postcss",
     "mikestead.dotenv",
-    "eamodio.gitlens",
+    // "eamodio.gitlens",
     "antfu.iconify",
     "Vue.volar"
   ]

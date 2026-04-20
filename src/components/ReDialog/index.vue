@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { $t, transformI18n } from "@/plugins/i18n";
 import {
   type EventType,
   type ButtonProps,
@@ -24,7 +25,7 @@ const footerButtons = computed(() => {
       ? options.footerButtons
       : ([
           {
-            label: "取消",
+            label: transformI18n($t("dialog.pureCancel")),
             text: true,
             bg: true,
             btnClick: ({ dialog: { options, index } }) => {
@@ -38,7 +39,7 @@ const footerButtons = computed(() => {
             }
           },
           {
-            label: "确定",
+            label: transformI18n($t("dialog.pureOkey")),
             type: "primary",
             text: true,
             bg: true,
